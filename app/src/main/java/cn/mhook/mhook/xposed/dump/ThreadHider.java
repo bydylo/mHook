@@ -43,7 +43,7 @@ public class ThreadHider {
                                     if (isSuspicious(comm)) {
                                         String nn = POOL[idx % POOL.length];
                                         idx++;
-                                        NativeCore.setThreadName(Integer.parseInt(tid), nn);
+                                        // Thread renaming is not exposed by the current Bcore native API.
                                     }
                                 } catch (Throwable ignored) {
                                 }
