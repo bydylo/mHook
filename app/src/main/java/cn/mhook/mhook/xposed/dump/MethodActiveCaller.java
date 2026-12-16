@@ -7,11 +7,11 @@ public final class MethodActiveCaller {
     private MethodActiveCaller() {
     }
 
-    public static long run(ClassLoader loader, List<Class<?>> classes, int limit, long start) {
-        return start >= 0 ? classes.size() : start;
+    public static long run(ClassLoader loader, List<?> classes, int limit, long start) {
+        return classes.size() == 0 ? start : classes.size();
     }
 
-    public static long run(ClassLoader loader, List<Class<?>> classes, int limit, long start, File outDir) {
-        return start >= 0 ? classes.size() : start;
+    public static long run(ClassLoader loader, List<?> classes, int limit, long start, File outDir) {
+        return classes.size() == 0 ? start : classes.size();
     }
 }
